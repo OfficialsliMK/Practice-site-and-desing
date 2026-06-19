@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио вайбкодера — сайты, интерфейсы и digital-проекты с характером">
+  <title>Vibe Coder — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/text-type.css">
+  <link rel="stylesheet" href="css/target-cursor.css">
+  <link rel="stylesheet" href="css/testimonials.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar"></div>
+  </div>
+
+
+  <div class="atmosphere" aria-hidden="true">
+    <div class="noise"></div>
+    <div class="grid-lines"></div>
+    <div class="glow glow--1"></div>
+    <div class="glow glow--2"></div>
+    <div class="glow glow--3"></div>
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">Vibe<span>Coder</span></a>
+    <nav class="nav">
+      <a href="#about" data-nav="about">Обо мне</a>
+      <a href="#skills" data-nav="skills">Услуги</a>
+      <a href="#projects" data-nav="projects">Проекты</a>
+      <a href="#contact" data-nav="contact">Контакт</a>
+    </nav>
+    <a href="#contact" class="header-cta">Обсудить задачу</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-nav" aria-hidden="true">
+    <a href="#about" data-nav="about">Обо мне</a>
+    <a href="#skills" data-nav="skills">Услуги</a>
+    <a href="#projects" data-nav="projects">Проекты</a>
+    <a href="#contact" data-nav="contact">Контакт</a>
+  </div>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__layout">
+        <div class="hero__content">
+          <p class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            Vibe Coder / Portfolio / Web &amp; AI Experiences
+          </p>
+          <h1 class="hero__title">
+            <span
+              class="hero__title-type"
+              id="hero-text-type"
+              data-text="Я делаю сайты, интерфейсы и digital-проекты, которые выглядят как вайб, а работают как система"
+            >Я делаю сайты, интерфейсы и digital-проекты, которые выглядят как <em>вайб</em>, а работают как система</span>
+          </h1>
+          <p class="hero__subtitle">
+            Не просто «что-то сверстать», а собрать ощущение, стиль, логику и подачу так, чтобы проект хотелось открыть, листать и запомнить.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">Посмотреть проекты</a>
+            <a href="#contact" class="btn btn--ghost">Обсудить задачу</a>
+          </div>
+        </div>
+        <div class="hero__aside">
+          <div class="hero__photo-wrap">
+            <div class="hero__photo-orbit" aria-hidden="true"></div>
+            <figure class="hero__photo-frame">
+              <img
+                class="hero__photo"
+                src="TWO_Alinki.jpg"
+                alt="Фото автора — Vibe Coder"
+                width="480"
+                height="640"
+                loading="eager"
+                decoding="async"
+              >
+              <div class="hero__photo-overlay" aria-hidden="true"></div>
+              <div class="hero__photo-grain" aria-hidden="true"></div>
+              <span class="hero__photo-corner hero__photo-corner--tl" aria-hidden="true"></span>
+              <span class="hero__photo-corner hero__photo-corner--br" aria-hidden="true"></span>
+            </figure>
+            <span class="hero__photo-tag">vibe · code · design</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>лендинги</span><span>·</span><span>портфолио</span><span>·</span><span>AI-first</span><span>·</span><span>концепты</span><span>·</span><span>digital</span><span>·</span>
+          <span>лендинги</span><span>·</span><span>портфолио</span><span>·</span><span>AI-first</span><span>·</span><span>концепты</span><span>·</span><span>digital</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label"><span>01</span> Обо мне</div>
+          <h2 class="section__title">Я не просто пишу код — я собираю впечатление</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text">
+            <p>Я работаю на стыке кода, визуала, UX и AI-инструментов. Для меня сайт — это не набор блоков. Это ощущение от проекта, ритм, подача, структура и то, как человек чувствует себя внутри интерфейса.</p>
+            <p class="about__list-title">Я делаю:</p>
+            <ul class="about__list">
+              <li>лендинги</li>
+              <li>портфолио</li>
+              <li>промо-страницы</li>
+              <li>AI-first сайты и продукты</li>
+            </ul>
+            <p class="about__accent">Мой подход — сделать быстро, красиво и не бездумно. Чтобы проект не выглядел как очередной шаблон, собранный без вкуса и идеи.</p>
+          </div>
+          <div class="about__visual">
+            <div class="about__card">
+              <div class="about__card-ring"></div>
+              <span class="about__card-num">∞</span>
+              <span class="about__card-text">вайб + код + UX</span>
+            </div>
+            <div class="about__float-tag">editorial × digital</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section__inner">
+        <div class="section__header section__header--wide">
+          <div class="section__label"><span>02</span> Услуги</div>
+          <h2 class="section__title section__title--wide">Что я делаю</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card" style="--i:0">
+            <span class="card__num">01</span>
+            <h3 class="card__title">Лендинги</h3>
+            <p class="card__text">Сайты, которые не просто «есть», а собирают внимание, держат ритм и ведут человека по смыслу.</p>
+            <div class="card__line"></div>
+          </article>
+          <article class="card" style="--i:1">
+            <span class="card__num">02</span>
+            <h3 class="card__title">Портфолио и личные сайты</h3>
+            <p class="card__text">Страницы, которые показывают не только работы, но и стиль, характер и уровень.</p>
+            <div class="card__line"></div>
+          </article>
+          <article class="card" style="--i:2">
+            <span class="card__num">03</span>
+            <h3 class="card__title">Визуальные концепты</h3>
+            <p class="card__text">Когда нужен не просто сайт, а ощущение: атмосфера, характер, настроение, подача.</p>
+            <div class="card__line"></div>
+          </article>
+          <article class="card card--accent" style="--i:3">
+            <span class="card__num">04</span>
+            <h3 class="card__title">AI &amp; Web</h3>
+            <p class="card__text">Использую нейросети как инструмент ускорения и усиления идей, а не как замену мышлению.</p>
+            <ul class="card__tags">
+              <li>интерфейсы</li>
+              <li>спецпроекты</li>
+              <li>digital-концепты</li>
+            </ul>
+            <div class="card__line"></div>
+          </article>
+          <article class="card" style="--i:4">
+            <span class="card__num">05</span>
+            <h3 class="card__title">UX и структура</h3>
+            <p class="card__text">Продумываю, как человек читает, куда смотрит, где теряется и где принимает решение.</p>
+            <div class="card__line"></div>
+          </article>
+          <article class="card" style="--i:5">
+            <span class="card__num">06</span>
+            <h3 class="card__title">Быстрый запуск</h3>
+            <p class="card__text">Могу собрать сильную первую версию быстро, без месяцев бесконечных согласований.</p>
+            <div class="card__line"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section approach" id="approach">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label"><span>03</span> Подход</div>
+          <h2 class="section__title">Как я работаю</h2>
+        </div>
+        <ol class="approach__list">
+          <li class="approach__item" style="--i:0">
+            <span class="approach__step">01</span>
+            <div class="approach__body">
+              <h3 class="approach__heading">Сначала вайб</h3>
+              <p>Я смотрю не только на задачу, но и на ощущение, которое должен передавать проект.</p>
+            </div>
+            <div class="approach__connector"></div>
+          </li>
+          <li class="approach__item" style="--i:1">
+            <span class="approach__step">02</span>
+            <div class="approach__body">
+              <h3 class="approach__heading">Потом структура</h3>
+              <p>Красивый сайт без логики — это просто красивая обёртка. Поэтому я собираю смысл, сценарий и путь пользователя.</p>
+            </div>
+            <div class="approach__connector"></div>
+          </li>
+          <li class="approach__item" style="--i:2">
+            <span class="approach__step">03</span>
+            <div class="approach__body">
+              <h3 class="approach__heading">Потом реализация</h3>
+              <p>Когда есть стиль и логика, проект собирается быстрее, точнее и выглядит сильно.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section__inner">
+        <div class="section__header section__header--wide">
+          <div class="section__label"><span>04</span> Портфолио</div>
+          <h2 class="section__title section__title--wide">Избранные проекты</h2>
+        </div>
+        <div class="projects__grid">
+          <article class="project project--featured" style="--i:0">
+            <div class="project__preview project__preview--1">
+              <div class="project__mesh"></div>
+              <span class="project__badge">Лендинг</span>
+              <span class="project__index">01</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">AI Landing Experience</h3>
+              <p class="project__desc">Лендинг для digital-продукта с акцентом на атмосферу, скорость восприятия и современный визуал.</p>
+              <p class="project__done"><strong>Что сделано:</strong> структура, тексты, дизайн-концепция, сборка.</p>
+            </div>
+          </article>
+          <article class="project" style="--i:1">
+            <div class="project__preview project__preview--2">
+              <div class="project__mesh"></div>
+              <span class="project__badge">Портфолио</span>
+              <span class="project__index">02</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Portfolio for Creative Expert</h3>
+              <p class="project__desc">Личный сайт-портфолио, который показывает не только кейсы, но и стиль человека.</p>
+              <p class="project__done"><strong>Что сделано:</strong> позиционирование, подача, визуальный ритм, упаковка работ.</p>
+            </div>
+          </article>
+          <article class="project" style="--i:2">
+            <div class="project__preview project__preview--3">
+              <div class="project__mesh"></div>
+              <span class="project__badge">Воронка</span>
+              <span class="project__index">03</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Bot &amp; Funnel Page</h3>
+              <p class="project__desc">Промо-страница под воронку и digital-продукт с акцентом на конверсию и лёгкость восприятия.</p>
+              <p class="project__done"><strong>Что сделано:</strong> логика блоков, тексты, CTA, визуальный каркас.</p>
+            </div>
+          </article>
+          <article class="project" style="--i:3">
+            <div class="project__preview project__preview--4">
+              <div class="project__mesh"></div>
+              <span class="project__badge">Концепт</span>
+              <span class="project__index">04</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Concept Site for AI Creator</h3>
+              <p class="project__desc">Сайт с упором на трендовую подачу, сильный первый экран и ощущение «это хочется переслать».</p>
+              <p class="project__done"><strong>Что сделано:</strong> creative direction, структура, визуальная концепция.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="section__inner">
+        <div class="testimonials__layout">
+          <div class="testimonials__intro reveal">
+            <div class="section__label"><span>05</span> Отзывы</div>
+            <h2 class="section__title">Что говорят после запуска</h2>
+            <p class="testimonials__hint">
+              Свайпни верхнюю карточку влево — или нажми кнопку. <strong>Живые слова</strong> от людей, которым нужен был сайт с характером, а не «ещё одна страница».
+            </p>
+            <div class="testimonials__controls">
+              <button type="button" class="testimonials__btn cursor-target" data-testimonials-next>Следующий отзыв</button>
+              <span class="testimonials__counter" data-testimonials-counter>1 / 3</span>
+            </div>
+          </div>
+          <div class="testimonials__stack-wrap reveal">
+            <div class="testimonials__stack" id="testimonials-stack">
+              <article class="testimonial-card testimonial-card--front cursor-target" data-position="front" data-id="1">
+                <img
+                  class="testimonial-card__avatar"
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=256&h=256&fit=crop&crop=face"
+                  alt="Анна — эксперт по маркетингу"
+                  width="128"
+                  height="128"
+                  loading="lazy"
+                >
+                <p class="testimonial-card__quote">Сайт наконец передаёт мой стиль, а не просто «есть страница в интернете». Первый экран сразу цепляет — люди стали дольше листать и чаще писать.</p>
+                <p class="testimonial-card__author">
+                  Анна К.
+                  <span class="testimonial-card__role">эксперт · личный бренд</span>
+                </p>
+              </article>
+              <article class="testimonial-card testimonial-card--middle cursor-target" data-position="middle" data-id="2">
+                <img
+                  class="testimonial-card__avatar"
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=256&h=256&fit=crop&crop=face"
+                  alt="Михаил — основатель digital-студии"
+                  width="128"
+                  height="128"
+                  loading="lazy"
+                >
+                <p class="testimonial-card__quote">Собрали сильную первую версию быстро, без бесконечных созвонов. Структура, тексты и визуал — всё на месте. Выглядит дороже, чем стоило по факту.</p>
+                <p class="testimonial-card__author">
+                  Михаил Р.
+                  <span class="testimonial-card__role">основатель · digital-студия</span>
+                </p>
+              </article>
+              <article class="testimonial-card testimonial-card--back cursor-target" data-position="back" data-id="3">
+                <img
+                  class="testimonial-card__avatar"
+                  src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=256&h=256&fit=crop&crop=face"
+                  alt="Елена — продакт AI-сервиса"
+                  width="128"
+                  height="128"
+                  loading="lazy"
+                >
+                <p class="testimonial-card__quote">Нужен был лендинг под AI-продукт — получился не шаблон, а ощущение. Атмосфера, ритм, подача. Как будто проект сразу стал живым.</p>
+                <p class="testimonial-card__author">
+                  Елена В.
+                  <span class="testimonial-card__role">продакт · AI-сервис</span>
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label"><span>06</span> Преимущества</div>
+          <h2 class="section__title">Почему ко мне идут не просто за кодом</h2>
+        </div>
+        <div class="why__grid">
+          <div class="why__main">
+            <p class="why__lead">Потому что я умею видеть проект целиком.</p>
+            <div class="why__columns">
+              <div>
+                <p class="why__sub">Не только:</p>
+                <ul>
+                  <li>как это собрать</li>
+                </ul>
+              </div>
+              <div>
+                <p class="why__sub">но и:</p>
+                <ul>
+                  <li>как это подать</li>
+                  <li>как это будет восприниматься</li>
+                  <li>где человек зацепится взглядом</li>
+                  <li>что запомнит</li>
+                  <li>почему это будет выглядеть дороже, чем стоит</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="why__formula">
+            <p>Я соединяю:</p>
+            <div class="why__tags">
+              <span>эстетику</span>
+              <span class="why__plus">+</span>
+              <span>структуру</span>
+              <span class="why__plus">+</span>
+              <span>digital-мышление</span>
+              <span class="why__plus">+</span>
+              <span>скорость</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stack" id="stack">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label"><span>07</span> Стек</div>
+          <h2 class="section__title">Инструменты</h2>
+        </div>
+        <div class="badges">
+          <span class="badge">ChatGPT</span>
+          <span class="badge">Cursor</span>
+          <span class="badge">HTML / CSS / JS</span>
+          <span class="badge">React</span>
+          <span class="badge">Tailwind</span>
+          <span class="badge">Framer Motion</span>
+          <span class="badge">Figma</span>
+          <span class="badge">Tilda / Webflow / custom</span>
+          <span class="badge">Telegram / Bots / AI tools</span>
+        </div>
+        <p class="stack__note">Но если честно — главный инструмент не стек, а <em>вкус</em>, насмотренность и умение собирать цельное впечатление.</p>
+      </div>
+    </section>
+
+    <section class="section audience" id="audience">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label"><span>08</span> Аудитория</div>
+          <h2 class="section__title">Кому подойдёт моя работа</h2>
+        </div>
+        <ul class="audience__list">
+          <li style="--i:0">экспертам</li>
+          <li style="--i:1">креаторам</li>
+          <li style="--i:2">digital-проектам</li>
+          <li style="--i:3">AI продуктам</li>
+          <li style="--i:4">студиям</li>
+          <li style="--i:5">тем, кому нужен сайт с характером</li>
+          <li style="--i:6">тем, кто не хочет шаблонную безликую страницу</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section quote" id="quote">
+      <div class="quote__deco" aria-hidden="true">"</div>
+      <blockquote class="quote__text">
+        <span class="quote__line">Хороший сайт — это не когда «нормально сверстано».</span>
+        <span class="quote__line quote__line--accent">Это когда у проекта появляется энергия, форма и ощущение, что он живой.</span>
+      </blockquote>
+    </section>
+
+    <section class="section cta" id="contact">
+      <div class="section__inner cta__inner">
+        <div class="cta__corner cta__corner--tl" aria-hidden="true"></div>
+        <div class="cta__corner cta__corner--br" aria-hidden="true"></div>
+        <h2 class="cta__title">Если тебе нужен сайт, который выглядит сильно и ощущается современно — давай соберём</h2>
+        <p class="cta__text">Могу помочь с концепцией, структурой, упаковкой и реализацией. От первого вайба до готовой страницы.</p>
+        <div class="cta__actions">
+          <a href="mailto:hello@vibecoder.dev" class="btn btn--primary btn--large">Написать мне</a>
+          <a href="#projects" class="btn btn--ghost btn--large">Посмотреть работы</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Vibe Coder. Сайты с характером.</p>
+    <div class="footer__line" aria-hidden="true"></div>
+    <a href="#hero" class="footer__top">Наверх ↑</a>
+  </footer>
+
+  <script src="js/text-type.js"></script>
+  <script src="js/target-cursor.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
